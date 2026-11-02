@@ -1,0 +1,28 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #2b2118; background: #fbf7f2; line-height: 1.5; }
+.header { display: flex; align-items: center; justify-content: space-between; padding: 14px 32px; background: #3b2a1e; }
+.logo { color: #f2d9b6; font-size: 24px; font-weight: bold; text-decoration: none; }
+.nav { display: flex; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.nav a { display: block; padding: 8px 14px; color: #f2d9b6; text-decoration: none; border-radius: 6px; }
+.nav a:hover { background: #5a4130; }
+.nav a.active { background: #c8864b; color: #fff; }
+.container { max-width: 860px; margin: 0 auto; padding: 32px 20px 48px; }
+h1 { margin-top: 0; }
+.hero { text-align: center; padding: 56px 0; }
+.lead { font-size: 20px; }
+.buttons { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-top: 24px; }
+.btn { display: inline-block; padding: 10px 20px; background: #c8864b; color: #fff; border: 0; border-radius: 6px; font-size: 16px; text-decoration: none; cursor: pointer; }
+.btn:hover { background: #a96d39; }
+.btn-secondary { background: #3b2a1e; }
+.filters { display: flex; gap: 8px; margin: 16px 0; }
+.filter { padding: 8px 16px; border: 1px solid #c8864b; background: #fff; border-radius: 20px; cursor: pointer; font-size: 15px; }
+.filter.active-filter { background: #c8864b; color: #fff; }
+.menu-list { list-style: none; margin: 0 0 20px; padding: 0; }
+.menu-item { display: flex; justify-content: space-between; padding: 12px 4px; border-bottom: 1px solid #e5d8c8; }
+.item-price { font-weight: bold; }
+.field { margin-bottom: 14px; }
+.field label { display: block; margin-bottom: 4px; font-weight: bold; }
+.field input, .field textarea { width: 100%; padding: 8px 10px; border: 1px solid #bba88f; border-radius: 6px; font: inherit; }
+.error { display: block; min-height: 18px; color: #b3261e; font-size: 14px; }
+.footer { text-align: center; padding: 20px; color: #7a6a58; font-size: 14px; border-top: 1px solid #e5d8c8; }
+@media (max-width: 600px) { .header { flex-direction: column; gap: 8px; } }
